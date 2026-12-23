@@ -1,0 +1,9 @@
+truth,anomaly_flag,customers,avg_cross_sell_score,product_takeup
+drop,0,10,0.175,0.2
+drop,1,453,0.175,0.15
+new_category,0,1,0.146,0.0
+new_category,1,404,0.169,0.166
+none,0,5926,0.172,0.175
+none,1,702,0.183,0.181
+spike,0,17,0.124,0.059
+spike,1,487,0.177,0.181

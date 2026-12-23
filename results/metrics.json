@@ -1,0 +1,35 @@
+{
+  "customers": 8000,
+  "months": 12,
+  "categories": [
+    "grocery",
+    "fuel",
+    "travel",
+    "dining",
+    "ecommerce",
+    "utilities"
+  ],
+  "injected_anomalies": 1372,
+  "flagged": 2046,
+  "anomaly_precision": 0.657,
+  "anomaly_recall": 0.98,
+  "detection_by_type": {
+    "spike": {
+      "customers": 504,
+      "detection_rate": 0.966
+    },
+    "drop": {
+      "customers": 463,
+      "detection_rate": 0.978
+    },
+    "new_category": {
+      "customers": 405,
+      "detection_rate": 0.998
+    }
+  },
+  "cross_sell_base_rate": 0.1739,
+  "cross_sell_test_auc": 0.655,
+  "cross_sell_top_decile_takeup": 0.321,
+  "cross_sell_top_decile_lift": 1.82,
+  "flagged_and_top_quintile_cross_sell": 433
+}

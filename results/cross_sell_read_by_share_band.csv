@@ -1,0 +1,4 @@
+travel_band,customers,product_takeup_rate,avg_wallet_inr
+travel share 15%+,1480,0.2784,25192.0
+travel share 5-15%,3249,0.1662,25763.0
+travel share <5%,3271,0.1342,25687.0
